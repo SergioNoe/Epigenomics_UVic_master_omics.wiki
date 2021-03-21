@@ -16,3 +16,5 @@ Analysis of ATAC-seq files of sigmoid colon and stomach from a sample of EN-TEx 
 
 * The number of peaks that intersect promoter regions
 * The number of peaks that fall outside gene coordinates 
+
+Found it at [2. EnTEx ATACseq exercise](https://github.com/SergioNoe/Epigenomics_UVic_master_omics/wiki/2.-EnTEx-ATACseq-exercise)
