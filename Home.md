@@ -1,0 +1,16 @@
+Welcome to the Epigenomics_UVic_master_omics wiki!
+
+This repository contains the exercices for the Master in Omics Data Analysis of the UVic-UCC for the lessons in Epigenomics.
+
+## Docker exercise
+
+Build a docker image to use python script seqClass.py used in class.
+
+This script is use to know if a fasta sequence is DNA or RNA.
+
+## EN‐TEx ATAC‐seq data: downstream analyses
+
+Analysis of ATAC-seq files of sigmoid colon and stomach from a sample of EN-TEx project
+
+* The number of peaks that intersect promoter regions
+* The number of peaks that fall outside gene coordinates 
